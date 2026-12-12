@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# build output
+frontend/.next/
+frontend/out/
+contracts/artifacts/
+contracts/cache/
+contracts/coverage/
+contracts/coverage.json
+contracts/typechain-types/
+
+# secrets — NEVER commit these
+.env
+.env.local
+.env*.local
+contracts/.env
+
+# misc
+.DS_Store
+*.log
+.vercel

@@ -1,0 +1,10 @@
+{
+  "contract": "CertificateRegistry",
+  "network": "localhost",
+  "chainId": 31337,
+  "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "txHash": "0x60f8916b9719ab67cdc0c9745cc2e6756c204689e0112172d64f85f6f0356ec0",
+  "blockNumber": 1,
+  "deployedAt": "2026-12-09T09:14:58.217Z"
+}

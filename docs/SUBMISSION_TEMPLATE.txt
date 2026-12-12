@@ -1,0 +1,18 @@
+Final Project — VeriCert: On-Chain Certificate Registry
+Team: [team name] — [6 member names]
+
+1. GitHub Repo:  https://github.com/[your-org]/vericert
+2. Live Demo:    https://[your-app].vercel.app   (Vercel)
+3. PowerPoint:   attached — VeriCert-Pitch-Deck.pptx
+   (if file upload is unavailable: Google Drive share link)
+
+Deployed contract (Sepolia): 0x[address]
+Etherscan (verified source): https://sepolia.etherscan.io/address/0x[address]
+
+---
+Short description (optional, for the text field):
+VeriCert is an on-chain certificate registry: universities register the
+keccak256 hash of each document on a public blockchain, documents stay
+off-chain on IPFS, and anyone can verify authenticity in seconds — with
+revocation as an auditable state change. Built with Solidity/Hardhat
+(26 tests) and Next.js + wagmi/viem (MetaMask, event-indexed history).
