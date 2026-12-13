@@ -6,9 +6,9 @@
 > then verify in seconds that a document is authentic, without emailing anyone or
 > trusting a central database.
 
-| | |
+| Item | Link |
 |---|---|
-| **Live demo** | _https://vericert.vercel.app (after deploying — see [DEPLOYMENT_AND_SUBMISSION](docs/DEPLOYMENT_AND_SUBMISSION.md))_ |
+| **Live demo** | https://vericert-beta.vercel.app |
 | **Deployed contract (Sepolia)** | _0xC7854eB92bF319fbC55E587Aa94d619c32Af2C2e_ |
 | **Etherscan (verified source)** | _https://sepolia.etherscan.io/address/0xC7854eB92bF319fbC55E587Aa94d619c32Af2C2e_ |
 | **Pitch deck** | [`docs/VeriCert-Pitch-Deck.pptx`](docs/VeriCert-Pitch-Deck.pptx) + [`docs/PITCH_SCRIPT.md`](docs/PITCH_SCRIPT.md) |
