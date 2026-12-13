@@ -1,11 +1,11 @@
 {
   "contract": "CertificateRegistry",
-  "network": "localhost",
-  "chainId": 31337,
-  "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
-  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
-  "txHash": "0x60f8916b9719ab67cdc0c9745cc2e6756c204689e0112172d64f85f6f0356ec0",
-  "blockNumber": 1,
-  "deployedAt": "2026-12-09T09:14:58.217Z",
-  "startBlock": 1
+  "network": "sepolia",
+  "chainId": 11155111,
+  "address": "0xC7854eB92bF319fbC55E587Aa94d619c32Af2C2e",
+  "deployer": "0xBd08aE01Bf654ad0f596692cef0054261C84a5DA",
+  "txHash": "0x3e6882d228efe4152e81e137979ccb86aebf20c7247949ddc09400dde661eec0",
+  "blockNumber": 12323797,
+  "deployedAt": "2026-12-12T17:48:01.513Z",
+  "startBlock": 12323797
 }

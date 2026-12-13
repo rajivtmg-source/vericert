@@ -20,5 +20,8 @@
   },
   "optionalDependencies": {
     "@nomicfoundation/edr-linux-x64-gnu": "^0.26.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
   }
 }

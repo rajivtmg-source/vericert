@@ -1,0 +1,10 @@
+{
+  "contract": "CertificateRegistry",
+  "network": "sepolia",
+  "chainId": 11155111,
+  "address": "0xC7854eB92bF319fbC55E587Aa94d619c32Af2C2e",
+  "deployer": "0xBd08aE01Bf654ad0f596692cef0054261C84a5DA",
+  "txHash": "0x3e6882d228efe4152e81e137979ccb86aebf20c7247949ddc09400dde661eec0",
+  "blockNumber": 12323797,
+  "deployedAt": "2026-12-12T17:48:01.513Z"
+}
